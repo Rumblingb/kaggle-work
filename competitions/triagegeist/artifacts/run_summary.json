@@ -1,0 +1,9 @@
+{
+  "metrics": {
+    "macro_f1": 0.8843489176820123,
+    "high_risk_recall": 0.9731576378721327,
+    "undertriage_rate": 0.0024
+  },
+  "submission_path": "/root/triagegeist-kaggle/artifacts/submission.csv",
+  "model_path": "/root/triagegeist-kaggle/artifacts/models/ensemble.joblib"
+}

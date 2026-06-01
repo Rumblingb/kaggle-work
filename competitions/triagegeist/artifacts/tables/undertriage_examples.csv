@@ -1,0 +1,25 @@
+patient_id,chief_complaint_raw,news2_score,spo2,gcs_total,age_group,language,arrival_mode,actual_acuity,predicted_acuity,prediction_gap,high_risk_probability
+TG-DCJTM7EJO,"acute upper GI bleed haematemesis, constant",4,100.0,10,elderly,Finnish,transfer,2,4,2,0.308181042114691
+TG-ELE6KBU5P,"hypoglycaemia resolved, no prior history of this",0,100.0,15,middle_aged,Finnish,walk-in,3,5,2,0.06384020183216156
+TG-DCNVNNVR8,haematuria significant with rigors,1,99.3,15,middle_aged,Russian,walk-in,3,5,2,0.02119686909459865
+TG-IIKZQPID0,renal colic moderate with diaphoresis,0,99.0,15,young_adult,Russian,walk-in,3,5,2,0.02106706678137372
+TG-74WN981ED,"pleuritic chest pain, for 2 days",0,98.2,15,middle_aged,Finnish,ambulance,3,5,2,0.013078453191664566
+TG-Y9WS5H6P7,exertional chest pain with fever,0,97.5,15,elderly,Finnish,walk-in,3,5,2,0.01060943693764933
+TG-I90K9YQXZ,"allergic rash moderate, intermittent",0,98.5,15,elderly,Arabic,ambulance,3,5,2,0.009632570341866053
+TG-G10PXZ922,severe migraine with photophobia with vomiting,1,97.1,15,young_adult,Finnish,ambulance,3,5,2,0.008473265450760086
+TG-I6JV7M02V,"pleuritic chest pain, onset today",0,100.0,15,middle_aged,Finnish,helicopter,3,5,2,0.00783773115732117
+TG-WKJDX1WJ9,suspected dengue fever in known patient,1,98.0,15,young_adult,Somali,ambulance,3,5,2,0.007219482780566842
+TG-HXJKFKOAD,suicidal ideation without plan with vomiting,1,99.6,15,middle_aged,Swedish,ambulance,3,5,2,0.006774155319423582
+TG-TES316VIV,"suspected dengue fever, since yesterday",0,98.0,15,middle_aged,Finnish,walk-in,3,5,2,0.005293597156435506
+TG-5OLR2DP5C,palpitations with near-syncope,0,97.3,15,middle_aged,Estonian,ambulance,3,5,2,0.004123616461790189
+TG-NZQF2PG8Q,acute vertigo with vomiting，worsening over hours,1,100.0,15,pediatric,Finnish,brought_by_family,3,5,2,0.004035506692630662
+TG-6O53RHGX9,"shingles with pain, worsening with movement",1,99.6,15,middle_aged,Finnish,walk-in,3,5,2,0.0037346601003731108
+TG-QI0L2QNIL,electrolyte imbalance symptomatic，worsening over hours,0,100.0,15,young_adult,English,walk-in,3,5,2,0.0028727183294039536
+TG-XI907NXCX,thyroid-related symptoms,1,99.9,15,middle_aged,Swedish,ambulance,3,5,2,0.0024874823867964677
+TG-VX0FNQZSN,"acute psychiatric decompensation, worsening with movement",0,100.0,15,elderly,Finnish,walk-in,3,5,2,0.0020782163857349014
+TG-0VQL2FT13,acute anxiety with functional impairment with vomiting,1,99.3,15,middle_aged,Finnish,transfer,3,5,2,0.0010726910076086866
+TG-WFQVCO8T7,erythema migrans tick bite with rigors,2,97.8,15,middle_aged,Finnish,brought_by_family,3,5,2,0.000950629332838039
+TG-2FZITJBNP,peripheral oedema worsening,3,98.6,15,middle_aged,Finnish,helicopter,3,5,2,0.0007224313349479816
+TG-2THAZYEUD,"peripheral oedema worsening, intermittent",1,96.6,15,pediatric,English,walk-in,3,5,2,0.0005938444881309795
+TG-2HSAWKLYH,foreign body sensation，worsening over hours,3,99.1,15,young_adult,Other,walk-in,3,5,2,0.0005246380212965839
+TG-2LV2Q0V67,unexplained weight loss with systemic symptoms with fever,0,100.0,15,young_adult,Other,walk-in,3,5,2,0.00034070943638632017
